@@ -9,6 +9,7 @@ Independent creator, Istanbul.
 ## 1. THE LEGEND: animated YouTube series
 
 A 2D anime-style drama about a small-town football team. Six episodes are in production.
+Channel: https://www.youtube.com/@EFSANETheLegend
 
 The whole post-production pipeline runs on Grok bots:
 
